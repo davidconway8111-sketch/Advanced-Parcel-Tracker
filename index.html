@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Advanced Parcel Tracking | Inspired by TrackOnline.io</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Advanced Parcel Tracker</h1>
+        <p>Real‑time shipments dashboard with history & interactive timeline</p>
+    </header>
+
+    <main class="main-content">
+
+        <!-- Tracking Input -->
+        <section class="tracking-section">
+            <input type="text" id="trackInput" placeholder="Enter tracking number…">
+            <select id="courierSelect">
+                <option value="">Auto‑detect courier</option>
+                <option>FedEx</option>
+                <option>DHL</option>
+                <option>USPS</option>
+                <option>UPS</option>
+            </select>
+            <button id="trackBtn">Track</button>
+        </section>
+
+        <!-- Recent History -->
+        <section class="history-section">
+            <h2>Search History</h2>
+            <ul id="historyList"></ul>
+        </section>
+
+        <!-- Result Panel -->
+        <section id="resultPanel" class="hidden">
+
+            <div class="card summary-card">
+                <h2 id="trackingDisplay">Tracking: —</h2>
+                <div class="progress-ring">
+                    <svg width="120" height="120">
+                        <circle class="ring-bg" cx="60" cy="60" r="52"></circle>
+                        <circle class="ring" cx="60" cy="60" r="52"></circle>
+                    </svg>
+                    <span id="progressPct">0%</span>
+                </div>
+                <p id="statusDisplay">Status: —</p>
+
+                <!-- Map preview placeholder -->
+                <div id="mapPreview" class="map-placeholder">Map preview (mock)</div>
+            </div>
+
+            <!-- Timeline -->
+            <div class="timeline-container">
+                <h3>Shipment Timeline</h3>
+                <div id="timelineList"></div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <a href="https://trackonline.io/" target="_blank">Back to TrackOnline.io</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
